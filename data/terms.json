@@ -2900,7 +2900,8 @@
     ],
     "related": [
       "invisible-route-sign",
-      "desk-research"
+      "desk-research",
+      "scqa"
     ],
     "relations": {
       "similar": [],
@@ -2912,6 +2913,45 @@
         "label": "Cambridge Dictionary｜storyline",
         "url": "https://dictionary.cambridge.org/dictionary/english/storyline"
       },
+      {
+        "label": "Barbara Minto｜The Pyramid Principle・SCQ Framework",
+        "url": "https://barbaraminto.com/"
+      }
+    ]
+  },
+  {
+    "id": "scqa",
+    "term": "SCQA",
+    "english": "Situation, Complication, Question, Answer",
+    "reading": "えすしーきゅーえー",
+    "oneLine": "状況・問題や変化・問い・答えの順で、なぜその結論が必要なのかを伝える論理構成のフレームワーク。",
+    "detail": "SCQAは、S（Situation：読み手と共有できる現状・前提）、C（Complication：現状を揺さぶる問題・変化・ギャップ）、Q（Question：その変化から自然に生じる問い）、A（Answer：問いに対する結論・提案）の4要素で論理を組み立てる方法。バーバラ・ミントのピラミッド原則における導入部のSCQの考え方と結びついている。\n\n重要なのはSからC、CからQ、QからAが自然につながること。特にCは単なる悪い出来事ではなく、新たな意思決定を必要にする変化や機会でもよい。AはQに直接答え、その根拠は後続の資料で検証・説明する。\n\nSCQAは資料全体の冒頭やエグゼクティブサマリー、提案書の骨格を考える際に有効。結論を先に求める読み手にはAを冒頭に置くなど、提示順は調整できる。",
+    "example": "新規事業の仮説例：S：ゴルフには多数の競技者がいる。C：しかし映像を定期的に撮影し、有料で分析したい顧客は限られる可能性がある。Q：どの顧客層を対象にすれば継続課金型の事業が成立するか。A：反復練習の頻度と支払意思が高い層を優先し、利用継続率と収益性を検証する。英語例：Use SCQA to explain why your recommendation matters.（SCQAで提案がなぜ重要なのかを説明する。）",
+    "misconception": "4つの見出しを埋めるだけでは論理構成にならない。CからQが導かれるか、AがQに答えているかを確認する。SCQAは問いと答えをつなぐ導入の設計であり、答えの正しさを証明する分析手法ではない。ストーリーラインは資料全体の主張の流れ、SCQAはその流れを設計するための型の一つ。",
+    "context": "コンサルティング資料で、調査結果の羅列から意思決定を促すストーリーラインに変換するために使う。資料作成前にS・C・Q・Aを各1文で書き、問いと結論の整合性を点検したい。",
+    "learnedAt": "2026-12-01",
+    "tags": [
+      "コンサルティング",
+      "資料作成",
+      "論理的思考",
+      "ストーリーライン",
+      "問題設定",
+      "ピラミッド原則"
+    ],
+    "categoryPath": [
+      "ビジネス",
+      "コンサルティング",
+      "資料作成・論理構成"
+    ],
+    "related": [
+      "storyline"
+    ],
+    "relations": {
+      "similar": [],
+      "contrast": []
+    },
+    "visual": "",
+    "sources": [
       {
         "label": "Barbara Minto｜The Pyramid Principle・SCQ Framework",
         "url": "https://barbaraminto.com/"
