@@ -3114,5 +3114,48 @@
         "url": "https://doi.org/10.1037/pspi0000014"
       }
     ]
+  },
+  {
+    "id": "soft-socializing",
+    "term": "ソフトソーシャライジング",
+    "english": "Soft socializing",
+    "reading": "そふとそーしゃらいじんぐ",
+    "oneLine": "会話を盛り上げることを求めず、気軽な共同活動や同じ時間を過ごすことを通じて人とつながる交流スタイル。",
+    "detail": "ソフトソーシャライジング（soft socializing）は、散歩、読書会、映画鑑賞、料理、ボードゲームなど、比較的負担の少ない活動を通じて人と交流するスタイル。2026年には英語圏のメディアでZ世代の交流トレンドとして紹介されているが、厳密な定義や効果測定が確立された学術用語としてではなく、交流のあり方を説明する言葉として捉えたい。\n\n背景には、会話を絶やさない、面白い人だと思われる、場を盛り上げるといった対人場面での負担がある。共同活動があれば会話のきっかけが自然に生まれ、沈黙も許容されやすくなる。交流の目的を「うまく振る舞うこと」から「同じ時間を過ごすこと」へ移す、という考え方である。必ずしも安価・静かである必要はなく、参加者にとって無理なく過ごせることが重要。\n\nスポーツやエンタメの体験設計にも応用できる。参加者同士が直接会話することを強制するより、観戦やゲームなど共有できる活動を用意することで、自然に関係が生まれる場を設計できる可能性がある。",
+    "example": "友人と飲み会で何時間も話し続ける代わりに、公園を散歩する、カフェでそれぞれ本を読む、麻雀を楽しむ。会話しても、黙っていてもよい。英語例：Let's go for a walk instead of having a big night out.（大人数で夜に遊びに出かける代わりに、散歩しよう。）",
+    "misconception": "人付き合いを避けることや、浅い関係しか築かないことではない。また、内向的な人だけの交流方法でもない。強い一体感を生む集合的沸騰とも異なり、交流の心理的負担を抑えることに焦点がある。ただし両者は両立しうる。",
+    "context": "人と会うことの価値を会話量や盛り上がりだけで測らず、共有活動や気軽に同席できる環境から考えるために覚えておきたい。友人との過ごし方や、ファンコミュニティの参加設計にも応用できる。",
+    "learnedAt": "2026-12-27",
+    "tags": [
+      "社会心理学",
+      "コミュニケーション",
+      "人間関係",
+      "Z世代",
+      "コミュニティ",
+      "体験設計"
+    ],
+    "categoryPath": [
+      "人文・社会",
+      "心理学",
+      "社会心理学"
+    ],
+    "related": [
+      "collective-effervescence"
+    ],
+    "relations": {
+      "similar": [],
+      "contrast": []
+    },
+    "visual": "",
+    "sources": [
+      {
+        "label": "New York Tech｜Is “Soft Socializing” the Key to Better Relationships?",
+        "url": "https://www.nyit.edu/news/media/is-soft-socializing-the-key-to-better-relationships/"
+      },
+      {
+        "label": "Psychology Today｜What Is Soft Socializing?",
+        "url": "https://www.psychologytoday.com/ca/blog/the-ties-that-connect-us/202604/what-is-soft-socializing"
+      }
+    ]
   }
 ]
