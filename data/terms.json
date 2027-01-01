@@ -3241,5 +3241,49 @@
         "url": "https://www.marxists.org/reference/archive/hegel/works/pr/philosophy-of-right.pdf#page=8"
       }
     ]
+  },
+  {
+    "id": "humblebragging",
+    "term": "ハンブルブラッグ",
+    "english": "Humblebrag / Humblebragging",
+    "reading": "はんぶるぶらっぐ",
+    "oneLine": "謙遜や不満、自虐を装いながら、自分の実績や能力などを間接的に自慢する表現。",
+    "detail": "ハンブルブラッグ（humblebrag）は、humble（謙虚な）とbrag（自慢する）を組み合わせた語。自慢そのものを直接述べず、謙遜型（自分は大したことがないと前置きする）や不満型（成功に付随する苦労を訴える）で好ましい自己イメージを伝えようとする。行為や表現方法はhumblebraggingとも呼ばれる。\n\nSezer、Gino、Norton（2018）は9つの研究を通じ、謙遜型・不満型ともに率直な自慢より好感度や能力の評価などで不利になる場合があると報告した。自慢と親しみやすさの両立を狙っても、誠実さが疑われることで逆効果になりうる。\n\n自己紹介や広報では、実績を自虐で包むより、事実を率直に示し、経験から何を学んだか、なぜ今の問いを持つのかを伝える方法がある。",
+    "example": "謙遜型：「全然準備していなかったのに、なぜか難関の採用試験に受かってしまった。」不満型：「講演依頼が多すぎて、休む暇がない。」英語例：I had no time to prepare, but somehow I got the top score.（準備する時間がなかったのに、なぜか最高得点を取ってしまった。）",
+    "misconception": "謙遜、自虐、成功談のすべてがハンブルブラッグというわけではない。受け手が自慢のように感じても、書き手の意図までは断定できない。率直な実績紹介そのものを避ける必要もない。",
+    "context": "自己紹介の文章を読んで、自虐を交えた成功談がなぜ自慢っぽく感じられるのか考える中で知った。自分の自己紹介や仕事での実績の伝え方にも応用したい。",
+    "learnedAt": "2027-01-01",
+    "tags": [
+      "英語",
+      "社会心理学",
+      "自己呈示",
+      "印象形成",
+      "コミュニケーション",
+      "自己紹介",
+      "自慢"
+    ],
+    "categoryPath": [
+      "人文・社会",
+      "心理学",
+      "社会心理学"
+    ],
+    "related": [
+      "grandstanding"
+    ],
+    "relations": {
+      "similar": [],
+      "contrast": []
+    },
+    "visual": "",
+    "sources": [
+      {
+        "label": "Sezer, Gino & Norton (2018)｜Humblebragging: A Distinct—and Ineffective—Self-Presentation Strategy",
+        "url": "https://doi.org/10.1037/pspi0000108"
+      },
+      {
+        "label": "PubMed｜論文概要",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28922000/"
+      }
+    ]
   }
 ]
